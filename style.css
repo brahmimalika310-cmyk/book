@@ -1,0 +1,68 @@
+:root {
+    --vintage-cream: #FDFBF7;
+    --tattoo-red: #B22222;
+    --tattoo-black: #1A1A1A;
+    --tattoo-gold: #D4AF37;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--vintage-cream);
+    color: var(--tattoo-black);
+    overflow-x: hidden;
+}
+
+.font-display { font-family: 'Abril Fatface', serif; }
+.font-gothic { font-family: 'UnifrakturMaguntia', cursive; }
+
+.hero-gradient {
+    background: linear-gradient(135deg, #fdfbf7 0%, #f5e6d3 100%);
+}
+
+.btn-primary {
+    background-color: var(--tattoo-red);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 0px #7a1717;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0px #7a1717;
+    background-color: #9e1b1b;
+}
+
+.btn-primary:active {
+    transform: translateY(2px);
+    box-shadow: 0 0px 0px #7a1717;
+}
+
+.card-shadow {
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1);
+}
+
+.textured-bg {
+    background-image: url("https://www.transparenttextures.com/patterns/paper.png");
+}
+
+.floating {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
